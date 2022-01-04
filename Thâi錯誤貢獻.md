@@ -1,3 +1,5 @@
+`docker-compose exec gunicorn python manage.py shell`
+
 ```
 su = 'XX'
 
